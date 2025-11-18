@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExercicioCrudMongoDB", "ExercicioCrudMongoDB\ExercicioCrudMongoDB.csproj", "{CE846191-5CD4-46FD-A519-B3CECB6E95DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE846191-5CD4-46FD-A519-B3CECB6E95DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE846191-5CD4-46FD-A519-B3CECB6E95DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE846191-5CD4-46FD-A519-B3CECB6E95DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE846191-5CD4-46FD-A519-B3CECB6E95DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3BB27BAC-0237-41EB-B42B-9F095333084C}
+	EndGlobalSection
+EndGlobal
